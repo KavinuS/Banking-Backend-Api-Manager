@@ -452,5 +452,5 @@ Only start if you're ahead of schedule. Work from Snapshot #4 and restore if any
 - [x] P10 Versioning
 - [x] P11 Threat protection + observability · Snapshot #4 · `stage-b` tag
 - [ ] P12 Optional extras (not started: approval workflow, mTLS)
-- [x] P13 Panel package (deck itself still to build from these docs)
+- [x] P13 Panel package (deck: https://claude.ai/artifact/EwWLtT6yF752JDKYwYa81i, 11 slides, speaker notes included)
 - [ ] P14 Rehearsed, video recorded, frozen
